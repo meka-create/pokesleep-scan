@@ -461,8 +461,8 @@
     },
     {
       "path": "master-update-status.json",
-      "bytes": 166,
-      "sha256": "9a4aa01bb3f3c6f86979e3763aa0c59f74e4ff23a512f41d2d7be8a40f342b3e"
+      "bytes": 150,
+      "sha256": "306433fb253ff16a0b39dedcb0225300070e0cdf5c18c4f7d9af5bb01018c8d8"
     },
     {
       "path": "master_data.js",
